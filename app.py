@@ -42,6 +42,36 @@ logger = logging.getLogger(__name__)
 st.set_page_config(page_title="Budget vs Actual Variance", layout="wide")
 st.title("Budget vs Actual Variance Dashboard")
 
+# Used both in the first-visit explainer below and as the actual "flagged"
+# column text further down - defined once, up top, so the instructions and
+# the badge they refer to can never drift out of sync with each other.
+#
+# Row selection in st.dataframe is done via a checkbox at the far LEFT of
+# the table, not by clicking a cell - and the "flagged" column sits near
+# the right, several columns away from that checkbox. An earlier version of
+# this hint said "click to view" directly on the badge, which pointed users
+# at the wrong spot entirely (clicking the badge cell itself does nothing).
+# Wording now says "select" rather than "click" to match the checkbox
+# affordance Streamlit actually renders, not the cell the hint lives in.
+FLAGGED_LABEL = "FLAGGED — select row to view"
+OK_LABEL = "OK"
+
+# First-time-visitor aid, not a permanent fixture - kept to two short lines
+# so it doesn't compete with the actual dashboard below it. st.info() gives
+# a theme-aware light background + border for free (adapts correctly in
+# both light and dark mode), which is why this uses it instead of a
+# hand-rolled colored box - this file has a history of contrast bugs from
+# hardcoded colors that don't survive a theme switch.
+st.info(
+    "**What this is:** A budget-variance dashboard that automatically flags categories running "
+    "more than 10% off plan, then drafts an AI explanation for each one — grounded in the real "
+    "vendor-level transactions behind the number, not just the category total.\n\n"
+    "**Try it:** check the box at the left of any row marked **FLAGGED** below (not the row "
+    "itself - the checkbox) to open its commentary panel, where you'll see a confidence level, "
+    "the AI's drafted explanation, and an editable Approve button.",
+    icon="👋",
+)
+
 SLACK_CONFIDENCE_COLORS = {"high": "#16a34a", "medium": "#d97706", "low": "#dc2626"}
 SLACK_CONFIDENCE_EMOJI = {"high": "🟢", "medium": "🟠", "low": "🔴"}
 
@@ -182,11 +212,15 @@ def build_excel_export(display_df):
     data_export = display_df[
         ["month", "category", "budget", "actual", "variance_dollars", "variance_pct", "flagged"]
     ].copy()
+    # The on-screen "flagged" value carries a "click to view" hint meant for
+    # the interactive table - meaningless in a static spreadsheet, so it's
+    # normalized back to a plain FLAGGED/OK here before export.
+    data_export["flagged"] = data_export["flagged"].map(lambda v: "FLAGGED" if v == FLAGGED_LABEL else "OK")
     data_export["variance_pct"] = data_export["variance_pct"] / 100
     data_export.columns = ["Month", "Category", "Budget", "Actual", "Variance ($)", "Variance (%)", "Flagged"]
 
     commentary_records = []
-    for _, r in display_df[display_df["flagged"] == "FLAGGED"].iterrows():
+    for _, r in display_df[display_df["flagged"] == FLAGGED_LABEL].iterrows():
         category, month = r["category"], r["month"]
         commentary = get_commentary(category, month) or {}
         evidence = commentary.get("supporting_evidence") or []
@@ -287,12 +321,12 @@ st.subheader(f"Line items (flagged threshold: ±{THRESHOLD_PCT * 100:.0f}%)")
 
 
 def highlight_flagged(row):
-    style = "background-color: #7a1f1f; color: #ffffff; font-weight: 600" if row["flagged"] == "FLAGGED" else ""
+    style = "background-color: #7a1f1f; color: #ffffff; font-weight: 600" if row["flagged"] == FLAGGED_LABEL else ""
     return [style if col != "flagged" else "" for col in row.index]
 
 
 def badge_flagged(value):
-    if value == "FLAGGED":
+    if value == FLAGGED_LABEL:
         return "color: #dc2626; font-weight: 700"
     return "color: #9ca3af"
 
@@ -304,8 +338,10 @@ display_df = df[["month", "category", "budget", "actual", "variance_dollars", "v
 # Keeping a second hidden bool column doesn't work either - Streamlit reads
 # columns straight off the underlying DataFrame and ignores Styler.hide(), so
 # the row-highlight check below compares against the text label directly
-# instead of carrying a separate boolean column.
-display_df["flagged"] = display_df["flagged"].map({True: "FLAGGED", False: "OK"})
+# instead of carrying a separate boolean column. FLAGGED_LABEL carries a
+# "click to view" hint so a flagged row's clickability doesn't depend on
+# someone having read the explainer box above the table first.
+display_df["flagged"] = display_df["flagged"].map({True: FLAGGED_LABEL, False: OK_LABEL})
 display_df["reviewer_notes"] = [
     st.session_state.reviewer_notes.get((row.category, row.month), "") for row in display_df.itertuples()
 ]
@@ -371,7 +407,7 @@ else:
         selected = matches.iloc[0]
         category, month = selected["category"], selected["month"]
 
-        if selected["flagged"] != "FLAGGED":
+        if selected["flagged"] != FLAGGED_LABEL:
             st.caption(
                 f"{category} - {month} is within threshold; AI commentary is only generated for flagged rows."
             )
