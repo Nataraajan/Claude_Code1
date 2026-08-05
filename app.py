@@ -25,7 +25,6 @@ load_dotenv()
 
 from calculate_variance import INPUT_PATH, OUTPUT_PATH, THRESHOLD_PCT, compute_variance, load_rows, write_report
 from generate_commentary import (
-    _mock_transactions,
     build_user_prompt,
     call_claude,
     compute_confidence,
@@ -35,6 +34,7 @@ from generate_commentary import (
     get_variance_row,
     parse_json_response,
     prior_month_context,
+    real_transactions,
 )
 
 logger = logging.getLogger(__name__)
@@ -138,7 +138,7 @@ def get_commentary(category, month):
         return None
 
     variance_dollars = float(row["variance_dollars"])
-    transactions = _mock_transactions(category, month)
+    transactions = real_transactions(category, month)
     confidence, _ = compute_confidence(transactions, variance_dollars)
     prior_month, prior_variance_pct = prior_month_context(category, month)
     context_text = format_context(gather_context(category, month))

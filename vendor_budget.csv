@@ -1,0 +1,361 @@
+month,department,owner,category,vendor,budget_type,budgeted_amount
+2026-01,Engineering,Brian Yang,Software & tools,AWS,vendor,9000.0
+2026-01,Engineering,Brian Yang,Software & tools,GitHub,vendor,600.0
+2026-01,Engineering,Brian Yang,Software & tools,Datadog,vendor,1800.0
+2026-01,Engineering,Brian Yang,Software & tools,Figma,vendor,450.0
+2026-01,Engineering,Brian Yang,Software & tools,Asana,vendor,300.0
+2026-01,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1100.0
+2026-01,G&A,Michelle Miles,Software & tools,Zoom,vendor,380.0
+2026-01,Sales,David Guzman,Software & tools,Salesforce,vendor,3200.0
+2026-01,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2100.0
+2026-01,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18000.0
+2026-01,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9500.0
+2026-01,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7000.0
+2026-01,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22000.0
+2026-01,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9500.0
+2026-01,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2800.0
+2026-01,Sales,David Guzman,Travel & events,Marriott,vendor,2200.0
+2026-01,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,900.0
+2026-01,Engineering,Brian Yang,Salaries & benefits,,envelope,205000.0
+2026-01,Sales,David Guzman,Salaries & benefits,,envelope,115000.0
+2026-01,Marketing,Leslie Johnson,Salaries & benefits,,envelope,70000.0
+2026-01,G&A,Michelle Miles,Salaries & benefits,,envelope,68000.0
+2026-01,Marketing,Leslie Johnson,Software & tools,,envelope,900.0
+2026-01,Sales,David Guzman,Software & tools,,envelope,1300.0
+2026-01,G&A,Michelle Miles,Software & tools,,envelope,700.0
+2026-01,Sales,David Guzman,Contractor spend,,envelope,2500.0
+2026-01,G&A,Michelle Miles,Contractor spend,,envelope,1800.0
+2026-01,Sales,David Guzman,Marketing programs,,envelope,3000.0
+2026-01,G&A,Michelle Miles,Marketing programs,,envelope,1500.0
+2026-01,Engineering,Brian Yang,Travel & events,,envelope,700.0
+2026-01,Marketing,Leslie Johnson,Travel & events,,envelope,1100.0
+2026-02,Engineering,Brian Yang,Software & tools,AWS,vendor,9090.0
+2026-02,Engineering,Brian Yang,Software & tools,GitHub,vendor,606.0
+2026-02,Engineering,Brian Yang,Software & tools,Datadog,vendor,1818.0
+2026-02,Engineering,Brian Yang,Software & tools,Figma,vendor,454.5
+2026-02,Engineering,Brian Yang,Software & tools,Asana,vendor,303.0
+2026-02,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1111.0
+2026-02,G&A,Michelle Miles,Software & tools,Zoom,vendor,383.8
+2026-02,Sales,David Guzman,Software & tools,Salesforce,vendor,3232.0
+2026-02,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2121.0
+2026-02,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18054.0
+2026-02,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9528.5
+2026-02,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7021.0
+2026-02,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22088.0
+2026-02,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9538.0
+2026-02,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2805.6
+2026-02,Sales,David Guzman,Travel & events,Marriott,vendor,2204.4
+2026-02,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,901.8
+2026-02,Engineering,Brian Yang,Salaries & benefits,,envelope,206230.0
+2026-02,Sales,David Guzman,Salaries & benefits,,envelope,115690.0
+2026-02,Marketing,Leslie Johnson,Salaries & benefits,,envelope,70420.0
+2026-02,G&A,Michelle Miles,Salaries & benefits,,envelope,68408.0
+2026-02,Marketing,Leslie Johnson,Software & tools,,envelope,909.0
+2026-02,Sales,David Guzman,Software & tools,,envelope,1313.0
+2026-02,G&A,Michelle Miles,Software & tools,,envelope,707.0
+2026-02,Sales,David Guzman,Contractor spend,,envelope,2507.5
+2026-02,G&A,Michelle Miles,Contractor spend,,envelope,1805.4
+2026-02,Sales,David Guzman,Marketing programs,,envelope,3012.0
+2026-02,G&A,Michelle Miles,Marketing programs,,envelope,1506.0
+2026-02,Engineering,Brian Yang,Travel & events,,envelope,701.4
+2026-02,Marketing,Leslie Johnson,Travel & events,,envelope,1102.2
+2026-03,Engineering,Brian Yang,Software & tools,AWS,vendor,9180.9
+2026-03,Engineering,Brian Yang,Software & tools,GitHub,vendor,612.06
+2026-03,Engineering,Brian Yang,Software & tools,Datadog,vendor,1836.18
+2026-03,Engineering,Brian Yang,Software & tools,Figma,vendor,459.05
+2026-03,Engineering,Brian Yang,Software & tools,Asana,vendor,306.03
+2026-03,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1122.11
+2026-03,G&A,Michelle Miles,Software & tools,Zoom,vendor,387.64
+2026-03,Sales,David Guzman,Software & tools,Salesforce,vendor,3264.32
+2026-03,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2142.21
+2026-03,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18108.16
+2026-03,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9557.09
+2026-03,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7042.06
+2026-03,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22176.35
+2026-03,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9576.15
+2026-03,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2811.21
+2026-03,Sales,David Guzman,Travel & events,Marriott,vendor,2208.81
+2026-03,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,903.6
+2026-03,Engineering,Brian Yang,Salaries & benefits,,envelope,207467.38
+2026-03,Sales,David Guzman,Salaries & benefits,,envelope,116384.14
+2026-03,Marketing,Leslie Johnson,Salaries & benefits,,envelope,70842.52
+2026-03,G&A,Michelle Miles,Salaries & benefits,,envelope,68818.45
+2026-03,Marketing,Leslie Johnson,Software & tools,,envelope,918.09
+2026-03,Sales,David Guzman,Software & tools,,envelope,1326.13
+2026-03,G&A,Michelle Miles,Software & tools,,envelope,714.07
+2026-03,Sales,David Guzman,Contractor spend,,envelope,2515.02
+2026-03,G&A,Michelle Miles,Contractor spend,,envelope,1810.82
+2026-03,Sales,David Guzman,Marketing programs,,envelope,3024.05
+2026-03,G&A,Michelle Miles,Marketing programs,,envelope,1512.02
+2026-03,Engineering,Brian Yang,Travel & events,,envelope,702.8
+2026-03,Marketing,Leslie Johnson,Travel & events,,envelope,1104.4
+2026-04,Engineering,Brian Yang,Software & tools,AWS,vendor,9272.71
+2026-04,Engineering,Brian Yang,Software & tools,GitHub,vendor,618.18
+2026-04,Engineering,Brian Yang,Software & tools,Datadog,vendor,1854.54
+2026-04,Engineering,Brian Yang,Software & tools,Figma,vendor,463.64
+2026-04,Engineering,Brian Yang,Software & tools,Asana,vendor,309.09
+2026-04,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1133.33
+2026-04,G&A,Michelle Miles,Software & tools,Zoom,vendor,391.51
+2026-04,Sales,David Guzman,Software & tools,Salesforce,vendor,3296.96
+2026-04,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2163.63
+2026-04,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18162.49
+2026-04,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9585.76
+2026-04,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7063.19
+2026-04,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22265.06
+2026-04,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9614.46
+2026-04,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2816.83
+2026-04,Sales,David Guzman,Travel & events,Marriott,vendor,2213.23
+2026-04,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,905.41
+2026-04,Engineering,Brian Yang,Salaries & benefits,,envelope,208712.18
+2026-04,Sales,David Guzman,Salaries & benefits,,envelope,117082.44
+2026-04,Marketing,Leslie Johnson,Salaries & benefits,,envelope,71267.58
+2026-04,G&A,Michelle Miles,Salaries & benefits,,envelope,69231.36
+2026-04,Marketing,Leslie Johnson,Software & tools,,envelope,927.27
+2026-04,Sales,David Guzman,Software & tools,,envelope,1339.39
+2026-04,G&A,Michelle Miles,Software & tools,,envelope,721.21
+2026-04,Sales,David Guzman,Contractor spend,,envelope,2522.57
+2026-04,G&A,Michelle Miles,Contractor spend,,envelope,1816.25
+2026-04,Sales,David Guzman,Marketing programs,,envelope,3036.14
+2026-04,G&A,Michelle Miles,Marketing programs,,envelope,1518.07
+2026-04,Engineering,Brian Yang,Travel & events,,envelope,704.21
+2026-04,Marketing,Leslie Johnson,Travel & events,,envelope,1106.61
+2026-05,Engineering,Brian Yang,Software & tools,AWS,vendor,9365.44
+2026-05,Engineering,Brian Yang,Software & tools,GitHub,vendor,624.36
+2026-05,Engineering,Brian Yang,Software & tools,Datadog,vendor,1873.09
+2026-05,Engineering,Brian Yang,Software & tools,Figma,vendor,468.27
+2026-05,Engineering,Brian Yang,Software & tools,Asana,vendor,312.18
+2026-05,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1144.66
+2026-05,G&A,Michelle Miles,Software & tools,Zoom,vendor,395.43
+2026-05,Sales,David Guzman,Software & tools,Salesforce,vendor,3329.93
+2026-05,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2185.27
+2026-05,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18216.97
+2026-05,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9614.51
+2026-05,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7084.38
+2026-05,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22354.12
+2026-05,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9652.91
+2026-05,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2822.47
+2026-05,Sales,David Guzman,Travel & events,Marriott,vendor,2217.65
+2026-05,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,907.22
+2026-05,Engineering,Brian Yang,Salaries & benefits,,envelope,209964.46
+2026-05,Sales,David Guzman,Salaries & benefits,,envelope,117784.94
+2026-05,Marketing,Leslie Johnson,Salaries & benefits,,envelope,71695.18
+2026-05,G&A,Michelle Miles,Salaries & benefits,,envelope,69646.75
+2026-05,Marketing,Leslie Johnson,Software & tools,,envelope,936.54
+2026-05,Sales,David Guzman,Software & tools,,envelope,1352.79
+2026-05,G&A,Michelle Miles,Software & tools,,envelope,728.42
+2026-05,Sales,David Guzman,Contractor spend,,envelope,2530.14
+2026-05,G&A,Michelle Miles,Contractor spend,,envelope,1821.7
+2026-05,Sales,David Guzman,Marketing programs,,envelope,3048.29
+2026-05,G&A,Michelle Miles,Marketing programs,,envelope,1524.14
+2026-05,Engineering,Brian Yang,Travel & events,,envelope,705.62
+2026-05,Marketing,Leslie Johnson,Travel & events,,envelope,1108.83
+2026-06,Engineering,Brian Yang,Software & tools,AWS,vendor,9459.09
+2026-06,Engineering,Brian Yang,Software & tools,GitHub,vendor,630.61
+2026-06,Engineering,Brian Yang,Software & tools,Datadog,vendor,1891.82
+2026-06,Engineering,Brian Yang,Software & tools,Figma,vendor,472.95
+2026-06,Engineering,Brian Yang,Software & tools,Asana,vendor,315.3
+2026-06,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1156.11
+2026-06,G&A,Michelle Miles,Software & tools,Zoom,vendor,399.38
+2026-06,Sales,David Guzman,Software & tools,Salesforce,vendor,3363.23
+2026-06,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2207.12
+2026-06,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,32000
+2026-06,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9643.36
+2026-06,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7105.63
+2026-06,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22443.53
+2026-06,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9691.53
+2026-06,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2828.11
+2026-06,Sales,David Guzman,Travel & events,Marriott,vendor,2222.09
+2026-06,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,909.04
+2026-06,Engineering,Brian Yang,Salaries & benefits,,envelope,211224.24
+2026-06,Sales,David Guzman,Salaries & benefits,,envelope,118491.65
+2026-06,Marketing,Leslie Johnson,Salaries & benefits,,envelope,72125.35
+2026-06,G&A,Michelle Miles,Salaries & benefits,,envelope,70064.63
+2026-06,Marketing,Leslie Johnson,Software & tools,,envelope,945.91
+2026-06,Sales,David Guzman,Software & tools,,envelope,1366.31
+2026-06,G&A,Michelle Miles,Software & tools,,envelope,735.71
+2026-06,Sales,David Guzman,Contractor spend,,envelope,2537.73
+2026-06,G&A,Michelle Miles,Contractor spend,,envelope,1827.16
+2026-06,Sales,David Guzman,Marketing programs,,envelope,3060.48
+2026-06,G&A,Michelle Miles,Marketing programs,,envelope,1530.24
+2026-06,Engineering,Brian Yang,Travel & events,,envelope,707.03
+2026-06,Marketing,Leslie Johnson,Travel & events,,envelope,1111.04
+2026-07,Engineering,Brian Yang,Software & tools,AWS,vendor,9553.68
+2026-07,Engineering,Brian Yang,Software & tools,GitHub,vendor,636.91
+2026-07,Engineering,Brian Yang,Software & tools,Datadog,vendor,1910.74
+2026-07,Engineering,Brian Yang,Software & tools,Figma,vendor,477.68
+2026-07,Engineering,Brian Yang,Software & tools,Asana,vendor,318.46
+2026-07,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1167.67
+2026-07,G&A,Michelle Miles,Software & tools,Zoom,vendor,403.38
+2026-07,Sales,David Guzman,Software & tools,Salesforce,vendor,3396.86
+2026-07,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2229.19
+2026-07,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18326.44
+2026-07,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9672.29
+2026-07,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7126.95
+2026-07,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22533.31
+2026-07,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9730.29
+2026-07,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2833.77
+2026-07,Sales,David Guzman,Travel & events,Marriott,vendor,2226.53
+2026-07,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,910.85
+2026-07,Engineering,Brian Yang,Salaries & benefits,,envelope,212491.59
+2026-07,Sales,David Guzman,Salaries & benefits,,envelope,119202.6
+2026-07,Marketing,Leslie Johnson,Salaries & benefits,,envelope,72558.1
+2026-07,G&A,Michelle Miles,Salaries & benefits,,envelope,70485.02
+2026-07,Marketing,Leslie Johnson,Software & tools,,envelope,955.37
+2026-07,Sales,David Guzman,Software & tools,,envelope,1379.98
+2026-07,G&A,Michelle Miles,Software & tools,,envelope,743.06
+2026-07,Sales,David Guzman,Contractor spend,,envelope,2545.34
+2026-07,G&A,Michelle Miles,Contractor spend,,envelope,1832.64
+2026-07,Sales,David Guzman,Marketing programs,,envelope,3072.72
+2026-07,G&A,Michelle Miles,Marketing programs,,envelope,1536.36
+2026-07,Engineering,Brian Yang,Travel & events,,envelope,708.44
+2026-07,Marketing,Leslie Johnson,Travel & events,,envelope,1113.27
+2026-08,Engineering,Brian Yang,Software & tools,AWS,vendor,9649.22
+2026-08,Engineering,Brian Yang,Software & tools,GitHub,vendor,643.28
+2026-08,Engineering,Brian Yang,Software & tools,Datadog,vendor,1929.84
+2026-08,Engineering,Brian Yang,Software & tools,Figma,vendor,482.46
+2026-08,Engineering,Brian Yang,Software & tools,Asana,vendor,321.64
+2026-08,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1179.35
+2026-08,G&A,Michelle Miles,Software & tools,Zoom,vendor,407.41
+2026-08,Sales,David Guzman,Software & tools,Salesforce,vendor,3430.83
+2026-08,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2251.48
+2026-08,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18381.42
+2026-08,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9701.3
+2026-08,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7148.33
+2026-08,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22623.44
+2026-08,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9769.21
+2026-08,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2839.44
+2026-08,Sales,David Guzman,Travel & events,Marriott,vendor,2230.99
+2026-08,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,912.68
+2026-08,Engineering,Brian Yang,Salaries & benefits,,envelope,213766.54
+2026-08,Sales,David Guzman,Salaries & benefits,,envelope,119917.81
+2026-08,Marketing,Leslie Johnson,Salaries & benefits,,envelope,72993.45
+2026-08,G&A,Michelle Miles,Salaries & benefits,,envelope,70907.93
+2026-08,Marketing,Leslie Johnson,Software & tools,,envelope,964.92
+2026-08,Sales,David Guzman,Software & tools,,envelope,1393.78
+2026-08,G&A,Michelle Miles,Software & tools,,envelope,750.49
+2026-08,Sales,David Guzman,Contractor spend,,envelope,2552.97
+2026-08,G&A,Michelle Miles,Contractor spend,,envelope,1838.14
+2026-08,Sales,David Guzman,Marketing programs,,envelope,3085.01
+2026-08,G&A,Michelle Miles,Marketing programs,,envelope,1542.51
+2026-08,Engineering,Brian Yang,Travel & events,,envelope,709.86
+2026-08,Marketing,Leslie Johnson,Travel & events,,envelope,1115.49
+2026-09,Engineering,Brian Yang,Software & tools,AWS,vendor,9745.71
+2026-09,Engineering,Brian Yang,Software & tools,GitHub,vendor,649.71
+2026-09,Engineering,Brian Yang,Software & tools,Datadog,vendor,1949.14
+2026-09,Engineering,Brian Yang,Software & tools,Figma,vendor,487.29
+2026-09,Engineering,Brian Yang,Software & tools,Asana,vendor,324.86
+2026-09,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1191.14
+2026-09,G&A,Michelle Miles,Software & tools,Zoom,vendor,411.49
+2026-09,Sales,David Guzman,Software & tools,Salesforce,vendor,3465.14
+2026-09,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2274.0
+2026-09,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18436.56
+2026-09,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9730.41
+2026-09,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7169.77
+2026-09,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22713.94
+2026-09,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9808.29
+2026-09,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2845.11
+2026-09,Sales,David Guzman,Travel & events,Marriott,vendor,2235.45
+2026-09,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,914.5
+2026-09,Engineering,Brian Yang,Salaries & benefits,,envelope,215049.14
+2026-09,Sales,David Guzman,Salaries & benefits,,envelope,120637.32
+2026-09,Marketing,Leslie Johnson,Salaries & benefits,,envelope,73431.41
+2026-09,G&A,Michelle Miles,Salaries & benefits,,envelope,71333.37
+2026-09,Marketing,Leslie Johnson,Software & tools,,envelope,974.57
+2026-09,Sales,David Guzman,Software & tools,,envelope,1407.71
+2026-09,G&A,Michelle Miles,Software & tools,,envelope,758.0
+2026-09,Sales,David Guzman,Contractor spend,,envelope,2560.63
+2026-09,G&A,Michelle Miles,Contractor spend,,envelope,1843.66
+2026-09,Sales,David Guzman,Marketing programs,,envelope,3097.35
+2026-09,G&A,Michelle Miles,Marketing programs,,envelope,1548.68
+2026-09,Engineering,Brian Yang,Travel & events,,envelope,711.28
+2026-09,Marketing,Leslie Johnson,Travel & events,,envelope,1117.72
+2026-10,Engineering,Brian Yang,Software & tools,AWS,vendor,9843.17
+2026-10,Engineering,Brian Yang,Software & tools,GitHub,vendor,656.21
+2026-10,Engineering,Brian Yang,Software & tools,Datadog,vendor,1968.63
+2026-10,Engineering,Brian Yang,Software & tools,Figma,vendor,492.16
+2026-10,Engineering,Brian Yang,Software & tools,Asana,vendor,328.11
+2026-10,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1203.05
+2026-10,G&A,Michelle Miles,Software & tools,Zoom,vendor,415.6
+2026-10,Sales,David Guzman,Software & tools,Salesforce,vendor,3499.79
+2026-10,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2296.74
+2026-10,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18491.87
+2026-10,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9759.6
+2026-10,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7191.28
+2026-10,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22804.79
+2026-10,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9847.52
+2026-10,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2850.81
+2026-10,Sales,David Guzman,Travel & events,Marriott,vendor,2239.92
+2026-10,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,916.33
+2026-10,Engineering,Brian Yang,Salaries & benefits,,envelope,216339.43
+2026-10,Sales,David Guzman,Salaries & benefits,,envelope,121361.15
+2026-10,Marketing,Leslie Johnson,Salaries & benefits,,envelope,73872.0
+2026-10,G&A,Michelle Miles,Salaries & benefits,,envelope,71761.37
+2026-10,Marketing,Leslie Johnson,Software & tools,,envelope,984.32
+2026-10,Sales,David Guzman,Software & tools,,envelope,1421.79
+2026-10,G&A,Michelle Miles,Software & tools,,envelope,765.58
+2026-10,Sales,David Guzman,Contractor spend,,envelope,2568.32
+2026-10,G&A,Michelle Miles,Contractor spend,,envelope,1849.19
+2026-10,Sales,David Guzman,Marketing programs,,envelope,3109.74
+2026-10,G&A,Michelle Miles,Marketing programs,,envelope,1554.87
+2026-10,Engineering,Brian Yang,Travel & events,,envelope,712.7
+2026-10,Marketing,Leslie Johnson,Travel & events,,envelope,1119.96
+2026-11,Engineering,Brian Yang,Software & tools,AWS,vendor,9941.6
+2026-11,Engineering,Brian Yang,Software & tools,GitHub,vendor,662.77
+2026-11,Engineering,Brian Yang,Software & tools,Datadog,vendor,1988.32
+2026-11,Engineering,Brian Yang,Software & tools,Figma,vendor,497.08
+2026-11,Engineering,Brian Yang,Software & tools,Asana,vendor,331.39
+2026-11,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1215.08
+2026-11,G&A,Michelle Miles,Software & tools,Zoom,vendor,419.76
+2026-11,Sales,David Guzman,Software & tools,Salesforce,vendor,3534.79
+2026-11,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2319.71
+2026-11,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18547.35
+2026-11,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9788.88
+2026-11,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7212.86
+2026-11,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22896.01
+2026-11,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9886.91
+2026-11,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2856.51
+2026-11,Sales,David Guzman,Travel & events,Marriott,vendor,2244.4
+2026-11,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,918.16
+2026-11,Engineering,Brian Yang,Salaries & benefits,,envelope,217637.47
+2026-11,Sales,David Guzman,Salaries & benefits,,envelope,122089.31
+2026-11,Marketing,Leslie Johnson,Salaries & benefits,,envelope,74315.23
+2026-11,G&A,Michelle Miles,Salaries & benefits,,envelope,72191.94
+2026-11,Marketing,Leslie Johnson,Software & tools,,envelope,994.16
+2026-11,Sales,David Guzman,Software & tools,,envelope,1436.01
+2026-11,G&A,Michelle Miles,Software & tools,,envelope,773.24
+2026-11,Sales,David Guzman,Contractor spend,,envelope,2576.02
+2026-11,G&A,Michelle Miles,Contractor spend,,envelope,1854.73
+2026-11,Sales,David Guzman,Marketing programs,,envelope,3122.18
+2026-11,G&A,Michelle Miles,Marketing programs,,envelope,1561.09
+2026-11,Engineering,Brian Yang,Travel & events,,envelope,714.13
+2026-11,Marketing,Leslie Johnson,Travel & events,,envelope,1122.2
+2026-12,Engineering,Brian Yang,Software & tools,AWS,vendor,10041.02
+2026-12,Engineering,Brian Yang,Software & tools,GitHub,vendor,669.4
+2026-12,Engineering,Brian Yang,Software & tools,Datadog,vendor,2008.2
+2026-12,Engineering,Brian Yang,Software & tools,Figma,vendor,502.05
+2026-12,Engineering,Brian Yang,Software & tools,Asana,vendor,334.7
+2026-12,G&A,Michelle Miles,Software & tools,Google Workspace,vendor,1227.24
+2026-12,G&A,Michelle Miles,Software & tools,Zoom,vendor,423.95
+2026-12,Sales,David Guzman,Software & tools,Salesforce,vendor,3570.14
+2026-12,Marketing,Leslie Johnson,Software & tools,HubSpot,vendor,2342.9
+2026-12,Engineering,Brian Yang,Contractor spend,Coleman Consulting,vendor,18602.99
+2026-12,Engineering,Brian Yang,Contractor spend,Meza Solutions,vendor,9818.25
+2026-12,Marketing,Leslie Johnson,Contractor spend,Davis Consulting,vendor,7234.5
+2026-12,Marketing,Leslie Johnson,Marketing programs,Google Ads,vendor,22987.59
+2026-12,Marketing,Leslie Johnson,Marketing programs,LinkedIn Ads,vendor,9926.46
+2026-12,Sales,David Guzman,Travel & events,Delta Air Lines,vendor,2862.22
+2026-12,Sales,David Guzman,Travel & events,Marriott,vendor,2248.89
+2026-12,G&A,Michelle Miles,Travel & events,Airbnb for Work,vendor,920.0
+2026-12,Engineering,Brian Yang,Salaries & benefits,,envelope,218943.29
+2026-12,Sales,David Guzman,Salaries & benefits,,envelope,122821.85
+2026-12,Marketing,Leslie Johnson,Salaries & benefits,,envelope,74761.12
+2026-12,G&A,Michelle Miles,Salaries & benefits,,envelope,72625.09
+2026-12,Marketing,Leslie Johnson,Software & tools,,envelope,1004.1
+2026-12,Sales,David Guzman,Software & tools,,envelope,1450.37
+2026-12,G&A,Michelle Miles,Software & tools,,envelope,780.97
+2026-12,Sales,David Guzman,Contractor spend,,envelope,2583.75
+2026-12,G&A,Michelle Miles,Contractor spend,,envelope,1860.3
+2026-12,Sales,David Guzman,Marketing programs,,envelope,3134.67
+2026-12,G&A,Michelle Miles,Marketing programs,,envelope,1567.34
+2026-12,Engineering,Brian Yang,Travel & events,,envelope,715.55
+2026-12,Marketing,Leslie Johnson,Travel & events,,envelope,1124.44

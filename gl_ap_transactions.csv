@@ -1,0 +1,218 @@
+date,department,vendor_raw,invoice_number,amount,submitted_by
+2026-01-27,Engineering,DATADOG INC,INV-1001,1769.31,Brian Yang
+2026-01-24,Sales,"salesforce.com, inc.",INV-1002,3150.42,David Guzman
+2026-01-11,Engineering,COLEMAN CONSULTING,INV-1003,17657.49,Brian Yang
+2026-01-18,Engineering,MEZA SOLUTIONS INC,INV-1004,9880.61,Brian Yang
+2026-01-06,Marketing,DAVIS CONSULTING,INV-1005,7217.13,Leslie Johnson
+2026-01-02,Engineering,Payroll Run - Gusto,INV-1006,202140.4,Brian Yang
+2026-01-27,Sales,Payroll Run - Gusto,INV-1007,119960.98,David Guzman
+2026-01-29,Marketing,Payroll Run - Gusto,INV-1008,68079.42,Leslie Johnson
+2026-01-09,G&A,Payroll Run - Gusto,INV-1009,67726.53,Michelle Miles
+2026-01-12,Marketing,Sundry Software Subscriptions,INV-1010,912.76,Leslie Johnson
+2026-01-07,Sales,Sundry Software Subscriptions,INV-1011,1330.5,David Guzman
+2026-01-18,G&A,Sundry Software Subscriptions,INV-1012,701.66,Michelle Miles
+2026-01-26,Sales,SUNDRY CONTRACTOR INVOICES,INV-1013,2443.19,David Guzman
+2026-01-20,G&A,SUNDRY CONTRACTOR INVOICES,INV-1014,1710.25,Michelle Miles
+2026-01-04,Sales,Misc Marketing Spend - Various,INV-1015,2877.09,David Guzman
+2026-01-29,G&A,SUNDRY MARKETING VENDORS,INV-1016,1556.07,Michelle Miles
+2026-01-21,Engineering,Misc Travel & Expense - Various,INV-1017,699.61,Brian Yang
+2026-01-11,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1018,1075.71,Leslie Johnson
+2026-02-23,Engineering,DATADOG INC,INV-1019,1847.28,Brian Yang
+2026-02-13,Sales,SALESFORCE INC,INV-1020,3255.67,David Guzman
+2026-02-05,Engineering,Coleman Consulting LLC,INV-1021,18792.0,Brian Yang
+2026-02-03,Engineering,MEZA SOLUTIONS INC,INV-1022,9231.43,Brian Yang
+2026-02-21,Marketing,Davis Consulting Group,INV-1023,6758.69,Leslie Johnson
+2026-02-25,Engineering,Payroll Run - Gusto,INV-1024,214404.95,Brian Yang
+2026-02-17,Sales,Payroll Processing - Various,INV-1025,111672.38,David Guzman
+2026-02-11,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1026,71979.32,Leslie Johnson
+2026-02-14,G&A,Payroll Processing - Various,INV-1027,71630.34,Michelle Miles
+2026-02-09,Marketing,Misc SaaS - Various Vendors,INV-1028,922.54,Leslie Johnson
+2026-02-02,Sales,Misc SaaS - Various Vendors,INV-1029,1281.36,David Guzman
+2026-02-08,G&A,MISC SOFTWARE SPEND,INV-1030,710.28,Michelle Miles
+2026-02-03,Sales,Misc Contractor Spend - Various,INV-1031,2483.37,David Guzman
+2026-02-22,G&A,SUNDRY CONTRACTOR INVOICES,INV-1032,1880.94,Michelle Miles
+2026-02-25,Sales,Misc Marketing Spend - Various,INV-1033,3080.32,David Guzman
+2026-02-24,G&A,SUNDRY MARKETING VENDORS,INV-1034,1538.64,Michelle Miles
+2026-02-03,Engineering,Misc Travel & Expense - Various,INV-1035,667.42,Brian Yang
+2026-02-13,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1036,1072.73,Leslie Johnson
+2026-03-21,Engineering,Datadog Inc,INV-1037,1836.66,Brian Yang
+2026-03-25,Sales,"salesforce.com, inc.",INV-1038,3197.84,David Guzman
+2026-03-03,Engineering,COLEMAN CONSULTING,INV-1039,17453.07,Brian Yang
+2026-03-28,Engineering,MEZA SOLUTIONS INC,INV-1040,9211.01,Brian Yang
+2026-03-02,Marketing,DAVIS CONSULTING,INV-1041,7313.06,Leslie Johnson
+2026-03-18,Engineering,Payroll Run - Gusto,INV-1042,203533.59,Brian Yang
+2026-03-20,Sales,Payroll Processing - Various,INV-1043,117132.76,David Guzman
+2026-03-11,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1044,69101.18,Leslie Johnson
+2026-03-26,G&A,Payroll Processing - Various,INV-1045,67901.62,Michelle Miles
+2026-03-08,Marketing,Misc SaaS - Various Vendors,INV-1046,897.21,Leslie Johnson
+2026-03-30,Sales,Misc SaaS - Various Vendors,INV-1047,1366.28,David Guzman
+2026-03-29,G&A,MISC SOFTWARE SPEND,INV-1048,695.9,Michelle Miles
+2026-03-04,Sales,SUNDRY CONTRACTOR INVOICES,INV-1049,2602.81,David Guzman
+2026-03-18,G&A,Misc Contractor Spend - Various,INV-1050,1794.26,Michelle Miles
+2026-03-18,Sales,SUNDRY MARKETING VENDORS,INV-1051,3163.88,David Guzman
+2026-03-19,G&A,SUNDRY MARKETING VENDORS,INV-1052,1497.8,Michelle Miles
+2026-03-24,Engineering,Misc Travel & Expense - Various,INV-1053,715.35,Brian Yang
+2026-03-17,Marketing,Misc Travel & Expense - Various,INV-1054,1070.06,Leslie Johnson
+2026-04-22,Engineering,DATADOG INC,INV-1055,1901.32,Brian Yang
+2026-04-14,Sales,SALESFORCE INC,INV-1056,3338.88,David Guzman
+2026-04-17,Engineering,Coleman Consulting LLC,INV-1057,17637.18,Brian Yang
+2026-04-14,Engineering,MEZA SOLUTIONS INC,INV-1058,9414.77,Brian Yang
+2026-04-07,Marketing,DAVIS CONSULTING,INV-1059,7004.75,Leslie Johnson
+2026-04-05,Engineering,PAYROLL - ADP TOTALSOURCE,INV-1060,206728.56,Brian Yang
+2026-04-07,Sales,Payroll Processing - Various,INV-1061,113667.6,David Guzman
+2026-04-18,Marketing,Payroll Run - Gusto,INV-1062,71813.44,Leslie Johnson
+2026-04-17,G&A,PAYROLL - ADP TOTALSOURCE,INV-1063,66107.85,Michelle Miles
+2026-04-15,Marketing,Misc SaaS - Various Vendors,INV-1064,959.27,Leslie Johnson
+2026-04-07,Sales,Sundry Software Subscriptions,INV-1065,1361.25,David Guzman
+2026-04-09,G&A,Sundry Software Subscriptions,INV-1066,744.23,Michelle Miles
+2026-04-12,Sales,SUNDRY CONTRACTOR INVOICES,INV-1067,2556.8,David Guzman
+2026-04-12,G&A,SUNDRY CONTRACTOR INVOICES,INV-1068,1864.56,Michelle Miles
+2026-04-28,Sales,SUNDRY MARKETING VENDORS,INV-1069,2982.01,David Guzman
+2026-04-21,G&A,Misc Marketing Spend - Various,INV-1070,1517.63,Michelle Miles
+2026-04-13,Engineering,Misc Travel & Expense - Various,INV-1071,729.67,Brian Yang
+2026-04-05,Marketing,Misc Travel & Expense - Various,INV-1072,1100.58,Leslie Johnson
+2026-05-25,Engineering,Datadog Inc,INV-1073,1915.65,Brian Yang
+2026-05-17,Sales,Salesforce.com Inc,INV-1074,3224.47,David Guzman
+2026-05-21,Marketing,HubSpot Inc,INV-1075,2400.0,Leslie Johnson
+2026-05-04,Engineering,COLEMAN CONSULTING,INV-1076,18424.34,Brian Yang
+2026-05-17,Engineering,Meza Solutions LLC,INV-1077,9200.3,Brian Yang
+2026-05-23,Marketing,Davis Consulting Group,INV-1078,6788.68,Leslie Johnson
+2026-05-08,Engineering,Payroll Processing - Various,INV-1079,215089.19,Brian Yang
+2026-05-15,Sales,Payroll Run - Gusto,INV-1080,120280.78,David Guzman
+2026-05-23,Marketing,Payroll Run - Gusto,INV-1081,70698.96,Leslie Johnson
+2026-05-26,G&A,Payroll Processing - Various,INV-1082,69395.64,Michelle Miles
+2026-05-30,Marketing,MISC SOFTWARE SPEND,INV-1083,943.17,Leslie Johnson
+2026-05-05,Sales,Sundry Software Subscriptions,INV-1084,1330.55,David Guzman
+2026-05-25,G&A,Sundry Software Subscriptions,INV-1085,726.52,Michelle Miles
+2026-05-03,Sales,SUNDRY CONTRACTOR INVOICES,INV-1086,2435.68,David Guzman
+2026-05-04,G&A,SUNDRY CONTRACTOR INVOICES,INV-1087,1909.82,Michelle Miles
+2026-05-17,Sales,Misc Marketing Spend - Various,INV-1088,2976.6,David Guzman
+2026-05-09,G&A,SUNDRY MARKETING VENDORS,INV-1089,1548.75,Michelle Miles
+2026-05-04,Engineering,SUNDRY T&E REIMBURSEMENTS,INV-1090,683.64,Brian Yang
+2026-05-10,Marketing,Misc Travel & Expense - Various,INV-1091,1159.41,Leslie Johnson
+2026-06-27,Engineering,DATADOG INC,INV-1092,1911.07,Brian Yang
+2026-06-14,Sales,SALESFORCE INC,INV-1093,3313.83,David Guzman
+2026-06-07,Engineering,COLEMAN CONSULTING,INV-1094,32322.7,Brian Yang
+2026-06-19,Engineering,MEZA SOLUTIONS INC,INV-1095,9262.79,Brian Yang
+2026-06-26,Marketing,DAVIS CONSULTING,INV-1096,7107.39,Leslie Johnson
+2026-06-09,Engineering,Payroll Processing - Various,INV-1097,220118.33,Brian Yang
+2026-06-15,Sales,PAYROLL - ADP TOTALSOURCE,INV-1098,123467.48,David Guzman
+2026-06-18,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1099,70756.67,Leslie Johnson
+2026-06-14,G&A,Payroll Processing - Various,INV-1100,66574.35,Michelle Miles
+2026-06-08,Marketing,Misc SaaS - Various Vendors,INV-1101,958.84,Leslie Johnson
+2026-06-12,Sales,Sundry Software Subscriptions,INV-1102,1417.38,David Guzman
+2026-06-02,G&A,Sundry Software Subscriptions,INV-1103,702.64,Michelle Miles
+2026-06-22,Sales,Misc Contractor Spend - Various,INV-1104,2570.47,David Guzman
+2026-06-14,G&A,Misc Contractor Spend - Various,INV-1105,1845.79,Michelle Miles
+2026-06-26,Sales,SUNDRY MARKETING VENDORS,INV-1106,3156.57,David Guzman
+2026-06-22,G&A,Misc Marketing Spend - Various,INV-1107,1488.16,Michelle Miles
+2026-06-07,Engineering,Misc Travel & Expense - Various,INV-1108,728.23,Brian Yang
+2026-06-05,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1109,1117.14,Leslie Johnson
+2026-07-15,Engineering,DATADOG INC,INV-1110,1901.18,Brian Yang
+2026-07-09,Sales,SALESFORCE INC,INV-1111,3251.71,David Guzman
+2026-07-07,Engineering,Coleman Consulting LLC,INV-1112,17437.36,Brian Yang
+2026-07-18,Engineering,MEZA SOLUTIONS INC,INV-1113,9620.04,Brian Yang
+2026-07-24,Marketing,DAVIS CONSULTING,INV-1114,7262.87,Leslie Johnson
+2026-07-04,Engineering,PAYROLL - ADP TOTALSOURCE,INV-1115,202453.92,Brian Yang
+2026-07-27,Sales,Payroll Processing - Various,INV-1116,114697.22,David Guzman
+2026-07-03,Marketing,Payroll Run - Gusto,INV-1117,72537.32,Leslie Johnson
+2026-07-16,G&A,Payroll Processing - Various,INV-1118,72848.68,Michelle Miles
+2026-07-04,Marketing,MISC SOFTWARE SPEND,INV-1119,917.64,Leslie Johnson
+2026-07-30,Sales,Sundry Software Subscriptions,INV-1120,1362.72,David Guzman
+2026-07-08,G&A,Misc SaaS - Various Vendors,INV-1121,710.25,Michelle Miles
+2026-07-02,Sales,Misc Contractor Spend - Various,INV-1122,2462.56,David Guzman
+2026-07-21,G&A,Misc Contractor Spend - Various,INV-1123,1783.72,Michelle Miles
+2026-07-24,Sales,Misc Marketing Spend - Various,INV-1124,2932.41,David Guzman
+2026-07-03,G&A,Misc Marketing Spend - Various,INV-1125,1601.97,Michelle Miles
+2026-07-17,Engineering,Misc Travel & Expense - Various,INV-1126,710.96,Brian Yang
+2026-07-17,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1127,1058.94,Leslie Johnson
+2026-08-16,Engineering,Datadog Inc,INV-1128,1917.95,Brian Yang
+2026-08-07,Sales,Salesforce.com Inc,INV-1129,3448.13,David Guzman
+2026-08-21,Engineering,Coleman Consulting LLC,INV-1130,17712.03,Brian Yang
+2026-08-16,Engineering,Meza Solutions LLC,INV-1131,9280.51,Brian Yang
+2026-08-15,Marketing,DAVIS CONSULTING,INV-1132,7149.22,Leslie Johnson
+2026-08-12,Engineering,Payroll Run - Gusto,INV-1133,213650.15,Brian Yang
+2026-08-30,Sales,Payroll Processing - Various,INV-1134,122539.74,David Guzman
+2026-08-06,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1135,76583.44,Leslie Johnson
+2026-08-20,G&A,PAYROLL - ADP TOTALSOURCE,INV-1136,71859.67,Michelle Miles
+2026-08-28,Marketing,Sundry Software Subscriptions,INV-1137,964.92,Leslie Johnson
+2026-08-19,Sales,Sundry Software Subscriptions,INV-1138,1423.24,David Guzman
+2026-08-06,G&A,Misc SaaS - Various Vendors,INV-1139,736.96,Michelle Miles
+2026-08-17,Sales,SUNDRY CONTRACTOR INVOICES,INV-1140,2477.69,David Guzman
+2026-08-03,G&A,Misc Contractor Spend - Various,INV-1141,1838.13,Michelle Miles
+2026-08-23,Sales,Misc Marketing Spend - Various,INV-1142,3093.11,David Guzman
+2026-08-30,G&A,SUNDRY MARKETING VENDORS,INV-1143,1594.57,Michelle Miles
+2026-08-01,Engineering,SUNDRY T&E REIMBURSEMENTS,INV-1144,711.64,Brian Yang
+2026-08-02,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1145,1106.16,Leslie Johnson
+2026-09-24,Engineering,Datadog Inc,INV-1146,2036.59,Brian Yang
+2026-09-12,Sales,Salesforce.com Inc,INV-1147,3353.68,David Guzman
+2026-09-21,Engineering,Coleman Consulting LLC,INV-1148,18545.27,Brian Yang
+2026-09-23,Engineering,Meza Solutions LLC,INV-1149,9728.64,Brian Yang
+2026-09-24,Marketing,DAVIS CONSULTING,INV-1150,7126.12,Leslie Johnson
+2026-09-17,Engineering,Payroll Processing - Various,INV-1151,206186.44,Brian Yang
+2026-09-12,Sales,PAYROLL - ADP TOTALSOURCE,INV-1152,120828.17,David Guzman
+2026-09-15,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1153,70189.52,Leslie Johnson
+2026-09-24,G&A,PAYROLL - ADP TOTALSOURCE,INV-1154,71411.82,Michelle Miles
+2026-09-27,Marketing,MISC SOFTWARE SPEND,INV-1155,1011.42,Leslie Johnson
+2026-09-14,Sales,Sundry Software Subscriptions,INV-1156,1437.21,David Guzman
+2026-09-24,G&A,Misc SaaS - Various Vendors,INV-1157,746.18,Michelle Miles
+2026-09-07,Sales,Misc Contractor Spend - Various,INV-1158,2510.4,David Guzman
+2026-09-26,G&A,Misc Contractor Spend - Various,INV-1159,1812.34,Michelle Miles
+2026-09-23,Sales,Misc Marketing Spend - Various,INV-1160,3124.21,David Guzman
+2026-09-24,G&A,SUNDRY MARKETING VENDORS,INV-1161,1563.09,Michelle Miles
+2026-09-03,Engineering,Misc Travel & Expense - Various,INV-1162,726.54,Brian Yang
+2026-09-09,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1163,1071.54,Leslie Johnson
+2026-10-10,Engineering,Datadog HQ Inc.,INV-1164,1911.94,Brian Yang
+2026-10-28,Sales,"salesforce.com, inc.",INV-1165,3671.54,David Guzman
+2026-10-27,Engineering,Coleman Cnslt Grp,INV-1166,18576.29,Brian Yang
+2026-10-10,Engineering,Meza Solutions LLC,INV-1167,9790.81,Brian Yang
+2026-10-13,Marketing,Davis Consulting Group,INV-1168,7220.83,Leslie Johnson
+2026-10-10,Engineering,Payroll Run - Gusto,INV-1169,214873.06,Brian Yang
+2026-10-05,Sales,PAYROLL - ADP TOTALSOURCE,INV-1170,121175.7,David Guzman
+2026-10-13,Marketing,Payroll Run - Gusto,INV-1171,75175.09,Leslie Johnson
+2026-10-13,G&A,PAYROLL - ADP TOTALSOURCE,INV-1172,72143.61,Michelle Miles
+2026-10-12,Marketing,Misc SaaS - Various Vendors,INV-1173,969.19,Leslie Johnson
+2026-10-25,Sales,Sundry Software Subscriptions,INV-1174,1470.17,David Guzman
+2026-10-15,G&A,MISC SOFTWARE SPEND,INV-1175,754.96,Michelle Miles
+2026-10-30,Sales,SUNDRY CONTRACTOR INVOICES,INV-1176,2657.39,David Guzman
+2026-10-11,G&A,Misc Contractor Spend - Various,INV-1177,1793.34,Michelle Miles
+2026-10-18,Sales,Misc Marketing Spend - Various,INV-1178,3100.98,David Guzman
+2026-10-08,G&A,Misc Marketing Spend - Various,INV-1179,1543.57,Michelle Miles
+2026-10-29,Engineering,SUNDRY T&E REIMBURSEMENTS,INV-1180,699.85,Brian Yang
+2026-10-25,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1181,1125.17,Leslie Johnson
+2026-11-15,Engineering,Datadog HQ Inc.,INV-1182,1995.8,Brian Yang
+2026-11-11,Sales,"salesforce.com, inc.",INV-1183,3422.93,David Guzman
+2026-11-04,Engineering,Coleman Cnslt Grp,INV-1184,18835.71,Brian Yang
+2026-11-20,Engineering,Meza Solutions LLC,INV-1185,10247.26,Brian Yang
+2026-11-19,Marketing,DAVIS CONSULTING,INV-1186,6857.37,Leslie Johnson
+2026-11-27,Engineering,Payroll Run - Gusto,INV-1187,213660.57,Brian Yang
+2026-11-20,Sales,Payroll Processing - Various,INV-1188,116072.18,David Guzman
+2026-11-02,Marketing,PAYROLL - ADP TOTALSOURCE,INV-1189,78005.18,Leslie Johnson
+2026-11-12,G&A,Payroll Run - Gusto,INV-1190,73063.47,Michelle Miles
+2026-11-06,Marketing,Misc SaaS - Various Vendors,INV-1191,1016.46,Leslie Johnson
+2026-11-04,Sales,Misc SaaS - Various Vendors,INV-1192,1473.25,David Guzman
+2026-11-03,G&A,MISC SOFTWARE SPEND,INV-1193,792.97,Michelle Miles
+2026-11-03,Sales,Misc Contractor Spend - Various,INV-1194,2648.85,David Guzman
+2026-11-28,G&A,SUNDRY CONTRACTOR INVOICES,INV-1195,1796.16,Michelle Miles
+2026-11-26,Sales,Misc Marketing Spend - Various,INV-1196,3004.71,David Guzman
+2026-11-29,G&A,Misc Marketing Spend - Various,INV-1197,1629.63,Michelle Miles
+2026-11-17,Engineering,SUNDRY T&E REIMBURSEMENTS,INV-1198,746.48,Brian Yang
+2026-11-15,Marketing,SUNDRY T&E REIMBURSEMENTS,INV-1199,1132.49,Leslie Johnson
+2026-12-15,Engineering,Datadog HQ Inc.,INV-1200,1938.05,Brian Yang
+2026-12-21,Sales,SALESFORCE INC,INV-1201,3728.07,David Guzman
+2026-12-10,Engineering,COLEMAN CONSULTING,INV-1202,19081.35,Brian Yang
+2026-12-05,Engineering,Meza Solutions LLC,INV-1203,9477.42,Brian Yang
+2026-12-30,Marketing,Davis Consulting Group,INV-1204,7108.85,Leslie Johnson
+2026-12-28,Engineering,Payroll Run - Gusto,INV-1205,214032.28,Brian Yang
+2026-12-01,Sales,Payroll Run - Gusto,INV-1206,125239.13,David Guzman
+2026-12-30,Marketing,Payroll Processing - Various,INV-1207,71662.72,Leslie Johnson
+2026-12-14,G&A,PAYROLL - ADP TOTALSOURCE,INV-1208,72246.87,Michelle Miles
+2026-12-25,Marketing,MISC SOFTWARE SPEND,INV-1209,1028.04,Leslie Johnson
+2026-12-16,Sales,Misc SaaS - Various Vendors,INV-1210,1454.79,David Guzman
+2026-12-11,G&A,Sundry Software Subscriptions,INV-1211,816.45,Michelle Miles
+2026-12-29,Sales,SUNDRY CONTRACTOR INVOICES,INV-1212,2569.97,David Guzman
+2026-12-19,G&A,Misc Contractor Spend - Various,INV-1213,1891.95,Michelle Miles
+2026-12-24,Sales,SUNDRY MARKETING VENDORS,INV-1214,3052.12,David Guzman
+2026-12-09,G&A,Misc Marketing Spend - Various,INV-1215,1521.1,Michelle Miles
+2026-12-03,Engineering,Misc Travel & Expense - Various,INV-1216,680.47,Brian Yang
+2026-12-21,Marketing,Misc Travel & Expense - Various,INV-1217,1094.72,Leslie Johnson
