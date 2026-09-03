@@ -1,0 +1,27 @@
+name: Keep Streamlit Apps Awake
+
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping both live apps
+        run: |
+          set -e
+          ping_app() {
+            local name="$1" url="$2"
+            echo "--- $name ---"
+            code=$(curl -sS -L --max-time 60 -o /tmp/body -w "%{http_code}" "$url")
+            echo "$name HTTP $code"
+            if [ "$code" -lt 200 ] || [ "$code" -ge 400 ]; then
+              echo "Ping failed for $name" >&2
+              exit 1
+            fi
+          }
+          ping_app "Revenue-modeling" "https://revenue-modeling-nat.streamlit.app/"
+          ping_app "Claude_Code1" "https://claudecode1-kjxzyozjrl2nhl8wicbwtd.streamlit.app/"
